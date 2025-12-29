@@ -1,0 +1,8 @@
+transformers
+torch
+torchaudio
+fastapi
+uvicorn[standard]
+websockets
+sounddevice
+numpy
